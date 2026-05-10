@@ -1,0 +1,20 @@
+Today I completed the SQL Injection room on TryHackMe, and this was one of the most interesting rooms so far.
+
+I learned how attackers manipulate database queries through user input fields.
+
+At first, SQL Injection sounded complicated, but after this room, the concept became much clearer.
+
+One thing I found really important was how dangerous poor input validation can be.
+
+Even a simple login form can become vulnerable if user input is not handled properly.
+
+I also learned about:
+
+Authentication bypass
+UNION-based SQL Injection
+Blind SQL Injection
+Error-based SQL Injection
+
+This room helped me better understand web security and how attackers target databases in real-world applications.
+
+Definitely one of the most useful beginner rooms for learning web exploitation basics 🔐
